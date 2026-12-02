@@ -4,7 +4,7 @@
     "image": "/alex.png",
     "avatar": "/alex.png",
     "name": "Alejandro Gonzalez Venegas",
-    "skill": " Docente tecnico | Programador | Especialista en IA y Big Data",
+    "skill": " Docente tecnico | Programador | Especialista en Big Data",
     "location": "Madrid, Spain",
     "media": {
         "email": "agonzalez.venegas@outlook.com",
@@ -12,7 +12,7 @@
         "github": "https://github.com/Metalex84",
         "likedin": "https://linkedin.com/in/alejandro-gonzalez-venegas"
     },
-    "about": "Ingeniero de Software y Docente tecnico. Con un solido bagaje de mas de una decada en decada de productos tecnologicos, aporto una vision de negocio unica enfocada en la creacion de soluciones eficientes, escalables y orientadas al cliente. Oriento mi carrera hacia la IA y el Big Data.",
+    "about": "Docente tecnico con un solido bagaje en la empresa privada, aporto una vision 360 en la educación: ayudo a conectar la enseñanza reglada con el mundo profesional.",
     "technologies": [
         {
             "icon": "devicon-kotlin-plain",
@@ -72,17 +72,17 @@
             "icon": "notebook-pen",
             "title": "IFCD105 - Especialista en Big Data",
             "subtitle": "Inkor Formacion",
-            "description": "En desarrollo",
+            "description": "Especialidad formativa SEPE",
             "date": "2026",
-            "certificate": "Pendiente"
+            "certificate": "/data/Diploma_IFCD105_BigData_AGV.pdf"
             },
             {
             "icon": "notebook-pen",
-            "title": "Master de especializacion en Inteligencia Artificial y Big Data",
-            "subtitle": "CESUR Las Palmas de Gran Canaria",
+            "title": "Grado de Ingeniería en Inteligencia Artificial",
+            "subtitle": "Universidad Nacional de Educación a Distancia (UNED)",
             "description": "En desarrollo",
-            "date": "2026 - 2027",
-            "certificate": "Pendiente"
+            "date": "2026",
+            "certificate": "En curso"
             },
         {
             "icon": "notebook-pen",
@@ -143,9 +143,16 @@
     "experience": [
         {
             "icon": "graduation-cap",
-            "title": "Docente de FP",
+            "title": "Docente adjunto de FP reglada",
+            "subtitle": "Campus FP",
+            "description": "Docencia técnica en Virtualización, Administración de Sistemas y Redes.",
+            "date": "Septiembre 2026 - Actualidad"
+        },
+        {
+            "icon": "graduation-cap",
+            "title": "Docente técnico de FP reglada",
             "subtitle": "Linkia FP",
-            "description": "Docencia de desarrollo Mobile (Kotlin - Android), de Sistemas de decada (Odoo), de Interfaces Gráficas (C#, .NET), de Shell Scripting, de introducción a Amazon Web Services y de programacion avanzada en Java (Sockets, Threads, Hibernate). También tutorizo proyectos de fin de ciclo y practicas en empresa.",
+            "description": "Docencia técnica en desarrollo de software Mobile, Frontend y Backend, Web, Cloud y Shell Scripting. Tutorización de proyectos de fin de ciclo y practicas en empresa.",
             "date": "Noviembre 2024 - Junio 2026"
         },
         {
