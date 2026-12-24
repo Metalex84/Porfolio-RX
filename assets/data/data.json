@@ -80,9 +80,8 @@
             "icon": "notebook-pen",
             "title": "Grado de Ingeniería en Inteligencia Artificial",
             "subtitle": "Universidad Nacional de Educación a Distancia (UNED)",
-            "description": "En desarrollo",
-            "date": "2026",
-            "certificate": "En curso"
+            "description": "En curso",
+            "date": "2026"
             },
         {
             "icon": "notebook-pen",
@@ -113,7 +112,7 @@
             "subtitle": "BeJOB - IBM",
             "description": "Fundamentos de internet. Fundamentos de programacion. Fundamentos de Desarrollo web. Fundamentos de GIT y GITHUB. Conceptos básicos de Python. Programando en Python. Algoritmos. Django. Prueba con Python. programacion orientada a objetos en Python.",
             "date": "2024",
-            "certificate": "/data/diploma_python.pdf"
+            "certificate": "/data/diploma_Python.pdf"
         },
         {
             "icon": "code",
