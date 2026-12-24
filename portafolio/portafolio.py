@@ -35,6 +35,8 @@ def index() -> rx.Component:
 
 
 app = rx.App(
+    # This portfolio is static and is deployed without a Python backend.
+    enable_state=False,
     stylesheets=STYLESHEETS,
     style=BASE_STYLE,
     theme=rx.theme(
