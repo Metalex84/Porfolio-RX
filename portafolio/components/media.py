@@ -23,7 +23,7 @@ def media(data: Media) -> rx.Component:
             ),
             icon_button(
                 "link",
-                data.likedin
+                data.linkedin
             ),
             spacing=Size.SMALL.value
         ),

@@ -1,418 +1,155 @@
 {
-    "title": "Alejandro Gonzalez Venegas - Docente tecnico | Programador | Especialista en IA y Big Data | Python, Java, Kotlin, C#, C",
-    "description": "Porfolio de Alejandro Gonzalez Venegas - Docente tecnico | Programador | Especialista en IA y Big Data | Python, Java, Kotlin, C#, C",
+    "title": "Alejandro González | Desarrollo de software, proyectos y código",
+    "description": "Soy Alejandro González. Construyo aplicaciones web, exploro Android e IA y enseño programación construyendo. Una selección de proyectos con su contexto, decisiones técnicas y código.",
     "image": "/alex.png",
     "avatar": "/alex.png",
-    "name": "Alejandro Gonzalez Venegas",
-    "skill": " Docente tecnico | Programador | Especialista en Big Data",
-    "location": "Madrid, Spain",
+    "name": "Alejandro González",
+    "skill": "Desarrollador de software · Docente técnico",
+    "location": "Madrid, España",
+    "headline": "Ideas que se convierten en software.",
+    "introduction": "Soy Alejandro. Desarrollo aplicaciones, construyo prototipos y enseño programación con código que se puede explorar. Me interesa tanto cómo funciona una solución como para quién tiene sentido.",
+    "about": "Mi punto de encuentro está entre el código, las personas y el negocio. He desarrollado una aplicación interna para un equipo comercial y hoy llevo esa forma práctica de trabajar a la docencia técnica de FP: construyo prototipos que sirven para aprender, practicar y discutir decisiones de implementación. Mi recorrido previo en producto, compras y desarrollo de negocio dentro del sector IT me ayuda a mirar más allá de la pantalla.",
+    "now": "Estoy ampliando mi base en IA y datos: curso el Grado en Ingeniería en Inteligencia Artificial en la UNED y he realizado la especialidad IFCD105 de Big Data. Lo conecto con proyectos como PhotoBooth, sin perder de vista los fundamentos del desarrollo.",
     "media": {
         "email": "agonzalez.venegas@outlook.com",
-        "cv": "/data/CV_Alejandro_Gonzalez_2026.pdf",
         "github": "https://github.com/Metalex84",
-        "likedin": "https://linkedin.com/in/alejandro-gonzalez-venegas"
+        "linkedin": "https://www.linkedin.com/in/alejandro-gonzalez-venegas"
     },
-    "about": "Docente tecnico con un solido bagaje en la empresa privada, aporto una vision 360 en la educación: ayudo a conectar la enseñanza reglada con el mundo profesional.",
-    "technologies": [
-        {
-            "icon": "devicon-kotlin-plain",
-            "name": "Kotlin"
-        },
-        {
-            "icon": "devicon-androidstudio-plain",
-            "name": "Android Studio"
-        },
-        {
-            "icon": "devicon-jetpackcompose-plain",
-            "name": "Jetpack Compose"
-        },
-        {
-            "icon": "devicon-c-plain",
-            "name": "C"
-        },
-        {
-            "icon": "devicon-csharp-plain",
-            "name": "C#"
-        },
-        {
-            "icon": "devicon-java-plain",
-            "name": "Java"
-        },
-        {
-            "icon": "devicon-sqlite-plain",
-            "name": "SQLite"
-        },
-        {
-            "icon": "devicon-mysql-plain",
-            "name": "MySQL"
-        },
-        {
-            "icon": "devicon-html5-plain",
-            "name": "HTML"
-        },
-        {
-            "icon": "devicon-css3-plain",
-            "name": "CSS"
-        },
-        {
-            "icon": "devicon-python-plain",
-            "name": "Python"
-        },
-        {
-            "icon": "devicon-flask-plain",
-            "name": "Flask"
-        },
-        {
-            "icon": "devicon-selenium-plain",
-            "name": "Selenium"
-        }
+    "principles": [
+        "Entender la necesidad antes de elegir la herramienta.",
+        "Hacer visible la implementación: código y documentación.",
+        "Aprender construyendo; enseñar a partir de lo construido."
     ],
-    "training": [
+    "capabilities": [
         {
-            "icon": "notebook-pen",
-            "title": "IFCD105 - Especialista en Big Data",
-            "subtitle": "Inkor Formacion",
-            "description": "Especialidad formativa SEPE",
-            "date": "2026",
-            "certificate": "/data/Diploma_IFCD105_BigData_AGV.pdf"
-            },
-            {
-            "icon": "notebook-pen",
-            "title": "Grado de Ingeniería en Inteligencia Artificial",
-            "subtitle": "Universidad Nacional de Educación a Distancia (UNED)",
-            "description": "En curso",
-            "date": "2026"
-            },
-        {
-            "icon": "notebook-pen",
-            "title": "Grado Superior de Desarrollo de Aplicaciones Multiplataforma",
-            "subtitle": "CESUR Plaza Eliptica, Madrid",
-            "description": "Nota media 9.60",
-            "date": "2022 - 2024",
-            "certificate": "/data/cesur_academic_alex.pdf"
+            "icon": "panels-top-left",
+            "title": "De la interfaz a los datos",
+            "description": "Aplicaciones web con flujos de usuario, persistencia y conexión con servicios. Me interesa que la experiencia y el modelo de datos encajen.",
+            "tools": "JavaScript · Python / Flask · Supabase · PostgreSQL",
+            "evidence": "Ver Gym Tracker",
+            "url": "https://github.com/Metalex84/GymTracker"
         },
         {
-            "icon": "notebook-pen",
-            "title": "Ingeniero en Informatica",
-            "subtitle": "Universidad Autonoma de Madrid",
-            "description": "Sin finalizar",
-            "date": "2002 - 2006"
+            "icon": "workflow",
+            "title": "Backend que se puede explicar",
+            "description": "APIs y ejemplos donde se puede seguir el recorrido de una petición, desde el controlador hasta la base de datos.",
+            "tools": "Java · Spring Boot · JPA · SQL",
+            "evidence": "Explorar Orders API",
+            "url": "https://github.com/Metalex84/API_REST_Spring_Java_Sample"
         },
         {
-            "icon": "graduation-cap",
-            "title": "CS50",
-            "subtitle": "Harvard Online",
-            "description": "Introduction to Computer Science.",
-            "date": "2023 - 2024",
-            "certificate": "https://courses.edx.org/certificates/bee730002f474fda92406d16c1fa14df"
-        },
-        {
-            "icon": "code",
-            "title": "Introducción a la Programacion en Python",
-            "subtitle": "BeJOB - IBM",
-            "description": "Fundamentos de internet. Fundamentos de programacion. Fundamentos de Desarrollo web. Fundamentos de GIT y GITHUB. Conceptos básicos de Python. Programando en Python. Algoritmos. Django. Prueba con Python. programacion orientada a objetos en Python.",
-            "date": "2024",
-            "certificate": "/data/diploma_Python.pdf"
-        },
-        {
-            "icon": "code",
-            "title": "Cursus 42",
-            "subtitle": "42 The Network",
-            "description": "42 Madrid - Fundacion Telefonica.",
-            "date": "2023",
-            "certificate": "https://42madrid.com"
-        },
-        {
-            "icon": "notebook-pen",
-            "title": "Business Intelligence",
-            "subtitle": "Femxa Formacion",
-            "description": "ADGG102PO",
-            "date": "2020",
-            "certificate": "/data/ADGG102PO.pdf"
-        },
-        {
-            "icon": "graduation-cap",
-            "title": "Habilitación para la docencia en grados A, B y C del Sistema de Formacion Profesional",
-            "subtitle": "Impulso 06",
-            "description": "SSCE0110",
-            "date": "2025",
-            "certificate": "/data/SSCE0110.pdf"
-        }
-    ],
-    "experience": [
-        {
-            "icon": "graduation-cap",
-            "title": "Docente adjunto de FP reglada",
-            "subtitle": "Campus FP",
-            "description": "Docencia técnica en Virtualización, Administración de Sistemas y Redes.",
-            "date": "Septiembre 2026 - Actualidad"
-        },
-        {
-            "icon": "graduation-cap",
-            "title": "Docente técnico de FP reglada",
-            "subtitle": "Linkia FP",
-            "description": "Docencia técnica en desarrollo de software Mobile, Frontend y Backend, Web, Cloud y Shell Scripting. Tutorización de proyectos de fin de ciclo y practicas en empresa.",
-            "date": "Noviembre 2024 - Junio 2026"
-        },
-        {
-            "icon": "bird",
-            "title": "Programador",
-            "subtitle": "Autodidacta",
-            "description": "Desarrollo pequeños proyectos y prototipos para practicar lo aprendido en cursos y Formacion reglada y me apoyo en ellos para mi labor docente.",
-            "date": "Jun 2024 - Actualidad"
-        },
-        {
-            "icon": "terminal",
-            "title": "Web Developer (Practicas)",
-            "subtitle": "Horeca Rentable",
-            "description": "Reportando a Dirección, desarrollé íntegramente y desde cero una aplicación web para uso interno del equipo de Ventas. También desempeñé el rol de CTO, encargándome del mantenimiento de la plataforma y el dominio. Realicé una migración del correo electrónico corporativo y contribuí al posicionamiento SEO del sitio web.",
-            "date": "Feb 2024 - Jun 2024"
-        },
-        {
-            "icon": "person-standing",
-            "title": "Copywriter Freelance",
-            "subtitle": "Publisuites",
-            "description": "Creé contenido con intención de posicionamiento SEO para anunciantes, abordando diversas temáticas: Tecnología, Finanzas, Legal, Veterinaria, Psicología, RRHH…",
-            "date": "Abr 2020 - Jun 2022"
-        },
-        {
-            "icon": "cloud",
-            "title": "CSP Product Manager",
-            "subtitle": "GTI Software & Networking (V-Valley)",
-            "description": "Reportando al director de división, contribuí a la elaboración y ejecución del Plan de Marketing de Microsoft CSP, y lideré el lanzamiento de la linea de servicios de SKYKICK a todos los niveles (operaciones, comercial y soporte).",
-            "date": "Nov 2017 - Sep 2019"
-        },
-        {
-            "icon": "printer",
-            "title": "Operador de compras - Redes, Seguridad e Impresion",
-            "subtitle": "Aryan Comunicaciones",
-            "description": "Reportando a Operaciones, gestione los pedidos de compra en las lineas de negocio de Impresion, Redes y Seguridad (Brother, Fujitsu, Sun Microsystems, Supermicro, 3COM, Dell Sonicwall, TP-Link…). Vigile el cumplimiento de las fechas de entrega de los pedidos de compra, asi como los precios de las existencias; protegi y reporte los precios especiales, actualice las tarifas en el ERP (Navision), brinde soporte a Contabilidad de Proveedores y colabore con Product Management en la elaboracion de forecasts.",
-            "date": "Abr 2008 - Feb 2013 y Nov 2016 - Sep 2017"
-        },
-        {
-            "icon": "network",
-            "title": "Product Manager - Redes, Impresion y Monitores",
-            "subtitle": "Activa 2mil",
-            "description": "Reportando al director de Compras, gestione las líneas de negocio de Impresion, Monitores y Redes. Realice el aprovisionamiento de las existencias para satisfacer los forecast de ventas. Diseñe estrategias de ventas y generación de demanda. Negocie presupuestos trimestrales con los fabricantes (HP, Asus, Epson, Canon, LG,  AOC, Tenda…) para costear las acciones previstas.",
-            "date": "May 2014 - Dic 2015"
-        },
-        {
-            "icon": "presentation",
-            "title": "Soporte Postventa - pizarras digitales interactivas IQBoard",
-            "subtitle": "TBD (IQBoard Spain)",
-            "description": "Reportando a Direccion, gestione la posventa de las pizarras digitales interactivas IQBoard en España. Lleve la cuenta del parque de pizarras y recambios (por numero de serie, distribuidor y cliente final) y me coordine con el almacen para mantener siempre cuadrado el stock. Me encargue de atender incidencias in situ, de diagnosticar y realizar reparaciones, y reportar errores sistematicos al fabricante.",
-            "date": "Mar 2013 - Abr 2014"
-        },
-        {
-            "icon": "terminal",
-            "title": "Programador Junior Java J2EE",
-            "subtitle": "Planet Media Studios",
-            "description": "Reportando al director de Proyectos, participe en varios proyectos de desarrollo web en entorno Java J2EE, Apache Tomcat, TOAD (SQL) y Eclipse",
-            "date": "Nov 2006 - Feb 2007"
+            "icon": "smartphone",
+            "title": "Más de una forma de construir",
+            "description": "Exploro interfaces nativas en Android y vuelvo a C cuando quiero trabajar cerca de los procesos, la memoria y el sistema.",
+            "tools": "Kotlin · Jetpack Compose · C · Linux",
+            "evidence": "Explorar Android Bazar",
+            "url": "https://github.com/Metalex84/AndroidBazar"
         }
     ],
     "projects": [
         {
-            "icon": "image",
-            "title": "PhotoBooth con Inteligencia Artificial",
-            "subtitle": "AI Model - Web App",
-            "description": "Un modelo de Machine Learning entrenado para identificar patrones en las fotos proporcionadas por el usuario.",
+            "icon": "dumbbell",
+            "title": "Gym Tracker",
+            "subtitle": "Del entrenamiento de hoy al progreso de mañana.",
+            "category": "Aplicación web",
+            "description": "Un lugar para registrar series, recuperar rutinas y consultar la evolución de tus entrenamientos.",
+            "challenge": "Registrar un entrenamiento sin perder el hilo: encontrar ejercicios, anotar las series y tener a mano lo que hiciste la última vez.",
+            "implementation": "Frontend con JavaScript y Vite. Modo sin cuenta en localStorage y acceso con Supabase Auth; PostgreSQL guarda el estado por usuario con políticas RLS. La sincronización utiliza revisiones para detectar conflictos entre dispositivos.",
+            "scope": "Proyecto personal con demo pública. Incluye pruebas documentadas de cuentas, importación y sincronización. Guarda el estado completo por usuario; no ofrece fusión automática de conflictos.",
+            "featured": true,
             "technologies": [
-                {
-                    "icon": "devicon-google-plain",
-                    "name": "Google Teachable Machine"
-                },
-                {
-                    "icon": "devicon-python-plain",
-                    "name": "Python"
-                },
-                {
-                    "icon": "devicon-keras-plain",
-                    "name": "Keras"
-                },
-                {
-                    "icon": "devicon-flask-original",
-                    "name": "Flask"
-                }
+                {"name": "JavaScript"},
+                {"name": "Vite"},
+                {"name": "Supabase"},
+                {"name": "PostgreSQL"}
+            ],
+            "url": "https://gym-tracker-rust-theta.vercel.app",
+            "github": "https://github.com/Metalex84/GymTracker",
+            "sources": [
+                "https://github.com/Metalex84/GymTracker/blob/main/README.md",
+                "https://github.com/Metalex84/GymTracker/blob/main/package.json"
+            ]
+        },
+        {
+            "icon": "database",
+            "title": "Orders API",
+            "subtitle": "Una petición. Varias capas. Un recorrido claro.",
+            "category": "Backend · Ejemplo didáctico",
+            "description": "API REST de usuarios, productos y pedidos, con una estructura pensada para poder leerla y explicarla.",
+            "challenge": "Mostrar cómo se organiza un backend relacional más allá de escribir endpoints aislados.",
+            "implementation": "Java 21 y Spring Boot, con controladores, servicios y repositorios JPA sobre PostgreSQL. El README documenta las entidades, los endpoints y ejemplos de peticiones.",
+            "scope": "Ejemplo didáctico, no un servicio listo para producción: la configuración permite peticiones sin autenticación.",
+            "technologies": [
+                {"name": "Java"},
+                {"name": "Spring Boot"},
+                {"name": "JPA"},
+                {"name": "PostgreSQL"}
+            ],
+            "github": "https://github.com/Metalex84/API_REST_Spring_Java_Sample",
+            "sources": [
+                "https://github.com/Metalex84/API_REST_Spring_Java_Sample/blob/main/README.md"
+            ]
+        },
+        {
+            "icon": "scan-face",
+            "title": "PhotoBooth con IA",
+            "subtitle": "Un modelo que sale del cuaderno y entra en una app.",
+            "category": "IA aplicada · Prototipo",
+            "description": "Un fotomatón que clasifica imágenes según los accesorios y genera un collage al detectar gorro y gafas.",
+            "challenge": "Conectar la inferencia de un modelo con una interacción sencilla: subir una foto o capturarla con la cámara.",
+            "implementation": "Flask conecta la interfaz con un modelo Keras entrenado con Teachable Machine. Clasifica cuatro combinaciones de accesorios; Pillow compone el collage de 5 × 5.",
+            "scope": "Prototipo de clasificación de imágenes, no de identificación de personas. Sus resultados dependen de la iluminación y la calidad de la captura.",
+            "technologies": [
+                {"name": "Python"},
+                {"name": "Flask"},
+                {"name": "Keras"},
+                {"name": "Pillow"}
             ],
             "image": "/AI_PhotoBooth.png",
-            "github": "https://github.com/Metalex84/PhotoBooth_Keras_Teachable"
+            "image_alt": "Imagen de un fotomatón que ilustra el proyecto PhotoBooth",
+            "github": "https://github.com/Metalex84/PhotoBooth_Keras_Teachable",
+            "sources": [
+                "https://github.com/Metalex84/PhotoBooth_Keras_Teachable/blob/main/README.md"
+            ]
         },
         {
-            "icon": "library",
-            "title": "Biblioteca de Libros Android",
-            "subtitle": "Android App",
-            "description": "Una sencilla aplicacion que recupera datos de libros y permite filtrarlos, consultar sus detalles y agregarlos a una lista de favoritos.",
+            "icon": "shopping-bag",
+            "title": "Android Bazar",
+            "subtitle": "Explorar un catálogo también es un problema de interfaz.",
+            "category": "Android · Proyecto de aprendizaje",
+            "description": "Una aproximación nativa a la navegación de un catálogo: buscar, filtrar, ordenar y consultar productos.",
+            "challenge": "Combinar búsqueda por texto, categorías y ordenación sin interrumpir la exploración del catálogo.",
+            "implementation": "Kotlin y Jetpack Compose para presentar productos obtenidos de un JSON, ordenar por precio o valoración y mostrar productos de la misma categoría en el detalle.",
+            "scope": "Simulación de catálogo e-commerce para aprender desarrollo Android. No se presenta como una tienda con pagos reales.",
             "technologies": [
-                {
-                    "icon": "devicon-kotlin-plain",
-                    "name": "Kotlin"
-                },
-                {
-                    "icon": "devicon-jetpackcompose-plain",
-                    "name": "Jetpack Compose"
-                },
-                {
-                    "icon": "devicon-androidstudio-plain",
-                    "name": "Android Studio"
-                }
-            ],
-            "image": "/booklist.png",
-            "github": "https://github.com/Metalex84/AndroidBooklist"
-        },
-        {
-            "icon": "shopping-cart",
-            "title": "Bazar Online",
-            "subtitle": "Android App",
-            "description": "Una app que implementa un e-Commerce.",
-            "technologies": [
-                {
-                    "icon": "devicon-kotlin-plain",
-                    "name": "Kotlin"
-                },
-                {
-                    "icon": "devicon-jetpackcompose-plain",
-                    "name": "Jetpack Compose"
-                },
-                {
-                    "icon": "devicon-androidstudio-plain",
-                    "name": "Android Studio"
-                }
+                {"name": "Kotlin"},
+                {"name": "Jetpack Compose"},
+                {"name": "Android"}
             ],
             "image": "/androidbazar.png",
-            "github": "https://github.com/Metalex84/AndroidBazar"
-        },
-        {
-            "icon": "link",
-            "title": "LinkedIn Automator",
-            "subtitle": "Web App",
-            "description": "Un bot scrapper que trata de imitar a Sales Navigator, aunque con ciertas limitaciones.",
-            "technologies": [
-                {
-                    "icon": "devicon-python-plain",
-                    "name": "Python"
-                },
-                {
-                    "icon": "devicon-flask-plain",
-                    "name": "flask"
-                },
-                {
-                    "icon": "devicon-selenium-plain",
-                    "name": "Selenium"
-                },
-                {
-                    "icon": "devicon-html5-plain",
-                    "name": "HTML"
-                },
-                {
-                    "icon": "devicon-css3-plain",
-                    "name": "CSS"
-                },
-                {
-                    "icon": "devicon-bootstrap-plain",
-                    "name": "Bootstrap"
-                },
-                {
-                    "icon": "devicon-javascript-plain",
-                    "name": "JavaScript"
-                },
-                {
-                    "icon": "devicon-sqlite-plain",
-                    "name": "SQLite"
-                }
-            ],
-            "image": "/linkaut.png",
-            "github": "https://github.com/Metalex84/linkedin_automator"
-        },
-        {
-            "icon": "qr-code",
-            "title": "QR Generate",
-            "subtitle": "Web App",
-            "description": "Un sencillo generador de codigos QR online.",
-            "technologies": [
-                {
-                    "icon": "devicon-python-plain",
-                    "name": "Python"
-                },
-                {
-                    "icon": "devicon-flask-plain",
-                    "name": "flask"
-                },
-                {
-                    "icon": "devicon-html5-plain",
-                    "name": "HTML"
-                },
-                {
-                    "icon": "devicon-css3-plain",
-                    "name": "CSS"
-                },
-                {
-                    "icon": "devicon-bootstrap-plain",
-                    "name": "Bootstrap"
-                }
-            ],
-            "image": "/qrgen.png",
-            "url": "https://qr-generate-omcy.onrender.com",
-            "github": "https://github.com/Metalex84/qr_generate"
-        },
-        {
-            "icon": "square-user",
-            "title": "My CV",
-            "subtitle": "Static Web",
-            "description": "Lo que pretende ser esta misma pagina, pero con otra interfaz y hecha 'a mano' por mi.",
-            "technologies": [
-                {
-                    "icon": "devicon-html5-plain",
-                    "name": "HTML"
-                },
-                {
-                    "icon": "devicon-css3-plain",
-                    "name": "CSS"
-                },
-                {
-                    "icon": "devicon-bootstrap-plain",
-                    "name": "Bootstrap"
-                }
-            ],
-            "image": "/mycv.jpg",
-            "url": "https://metalex84.github.io/MYCV/",
-            "github": "https://github.com/Metalex84/MYCV"
+            "image_alt": "Captura de Android Bazar con una búsqueda de productos y su catálogo",
+            "github": "https://github.com/Metalex84/AndroidBazar",
+            "sources": [
+                "https://github.com/Metalex84/AndroidBazar/blob/main/README.md"
+            ]
         },
         {
             "icon": "terminal",
-            "title": "printf",
-            "subtitle": "Console library",
-            "description": "Mi propia implementación de la función 'printf' del lenguaje C.",
-            "technologies": [
-                {
-                    "icon": "devicon-c-plain",
-                    "name": "C"
-                },
-                {
-                    "icon": "devicon-linux-plain",
-                    "name": "Linux"
-                }
-            ],
-            "image": "/ft_printf.png",
-            "github": "https://github.com/Metalex84/ft_printf"
+            "title": "Minitalk",
+            "category": "Fundamentos · C / UNIX",
+            "description": "Un cliente y un servidor que intercambian mensajes usando únicamente SIGUSR1 y SIGUSR2. Un ejercicio de 42 Madrid para bajar al nivel de los procesos y las señales.",
+            "technologies": [{"name": "C"}, {"name": "UNIX"}],
+            "github": "https://github.com/Metalex84/minitalk",
+            "sources": ["https://github.com/Metalex84/minitalk/blob/main/README.md"]
         },
         {
-            "icon": "terminal",
-            "title": "minitalk",
-            "subtitle": "Console app",
-            "description": "Un sencillo sistema de envío y recepción de mensajes por terminal utilizando señales UNIX.",
-            "technologies": [
-                {
-                    "icon": "devicon-c-plain",
-                    "name": "C"
-                },
-                {
-                    "icon": "devicon-linux-plain",
-                    "name": "Linux"
-                }
-            ],
-            "image": "/minitalk.png",
-            "github": "https://github.com/Metalex84/minitalk"
+            "icon": "heart",
+            "title": "Una boda, unos cuantos commits",
+            "category": "Frontend · Proyecto personal",
+            "description": "Mi propia invitación de boda, llevada a la web con React, TypeScript y Tailwind CSS. Desarrollada con Firebase Studio y asistencia de IA: una necesidad personal convertida en proyecto.",
+            "technologies": [{"name": "React"}, {"name": "TypeScript"}, {"name": "Tailwind CSS"}],
+            "github": "https://github.com/Metalex84/jam_wedding",
+            "sources": ["https://github.com/Metalex84/jam_wedding/blob/main/README.md"]
         }
     ]
 }

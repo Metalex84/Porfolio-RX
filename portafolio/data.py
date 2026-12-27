@@ -1,14 +1,17 @@
 import json
+from pathlib import Path
 from typing import List
 
-from pydantic import BaseModel
+from pydantic import AliasChoices, BaseModel, Field
 
 
 class Media(BaseModel):
     email: str = ""
     cv: str = ""
     github: str = ""
-    likedin: str = ""
+    linkedin: str = Field(
+        default="", validation_alias=AliasChoices("linkedin", "likedin")
+    )
 
 
 class Technology(BaseModel):
@@ -27,6 +30,22 @@ class Info(BaseModel):
     image: str = ""
     url: str = ""
     github: str = ""
+    image_alt: str = ""
+    category: str = ""
+    challenge: str = ""
+    implementation: str = ""
+    scope: str = ""
+    featured: bool = False
+    sources: List[str] = Field(default_factory=list)
+
+
+class Capability(BaseModel):
+    icon: str
+    title: str
+    description: str
+    tools: str
+    evidence: str
+    url: str
 
 
 class Extra(BaseModel):
@@ -46,6 +65,11 @@ class Data(BaseModel):
     location: str = ""
     media: Media = Media()
     about: str = ""
+    headline: str = ""
+    introduction: str = ""
+    now: str = ""
+    principles: List[str] = Field(default_factory=list)
+    capabilities: List[Capability] = Field(default_factory=list)
     technologies: List[Technology] = []
     experience: List[Info] = []
     projects: List[Info] = []
@@ -53,7 +77,9 @@ class Data(BaseModel):
     #extras: List[Extra] = []
 
 
-with open("assets/data/data.json") as file:
+DATA_PATH = Path(__file__).resolve().parent.parent / "assets" / "data" / "data.json"
+
+with DATA_PATH.open(encoding="utf-8") as file:
     json_data = json.load(file)
 
 data = Data(**json_data)

@@ -20,10 +20,13 @@ class Size(Enum):
 
 
 STYLESHEETS = [
-    "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    "/portfolio.css",
 ]
 
 BASE_STYLE = {
+    "font_family": "'Segoe UI', system-ui, -apple-system, sans-serif",
+    "background_color": "#101412",
+    "color": "#eff4ef",
     rx.button: {
         "--cursor-button": "pointer"
     }
